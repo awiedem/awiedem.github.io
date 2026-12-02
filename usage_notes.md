@@ -237,7 +237,7 @@ European Parliament election results at the municipality level for **4 elections
 | Issue | Description |
 |-------|-------------|
 | **Vote shares use valid votes** | Party shares are shares of `valid_votes`. Releases before 27 September 2026 used `number_voters`; multiply such an older share by `number_voters / valid_votes` to convert it. |
-| **Mail-in vote allocation** | Votes from shared Briefwahl districts distributed proportionally to municipalities. Each party's allocated votes are rounded separately, so shares in those municipalities can sum to slightly more or less than 1. |
+| **Mail-in vote allocation** | Votes from shared Briefwahl districts distributed proportionally to municipalities. Each party's allocated votes are rounded separately, so shares in those municipalities can sum to slightly more or less than 1. The `_raked` files use a different split (see below). |
 
 </div>
 
@@ -347,7 +347,7 @@ Kreistag (county council) election results, **1948&ndash;2026**, at both municip
 Harmonized files map every election onto fixed municipal and county boundaries, using official crosswalks to track mergers, splits, and boundary shifts.
 
 - **Population-weighted aggregation**: Where multiple municipalities merged, votes are aggregated to the new municipality's boundaries using population-based weighting.
-- **Mail-in vote allocation**: For mail-in voting districts shared by multiple municipalities, mail-in votes are allocated proportionally based on the number of polling-card voters in each municipality. This is an approximation.
+- **Mail-in vote allocation**: For mail-in voting districts shared by multiple municipalities, mail-in votes are allocated proportionally based on the number of polling-card voters in each municipality. This is an approximation. Under this rule every member municipality receives the district's mail-in party shares, which pulls its results toward the district average. The `_raked` versions of the three federal municipality files (`federal_muni_unharm_raked`, `federal_muni_harm_21_raked`, `federal_muni_harm_25_raked`) keep each municipality's number of mail-in votes but split them across parties in proportion to its own in-person result (shrunk toward the district's for small municipalities), while still matching the district's mail-in totals per party. In these files, party votes add up to valid votes in all but a few rows. Turnout and all other columns are identical to the default files; only party shares in municipalities that share a mail-in district differ, by 0.2–0.4 percentage points on average.
 - **Rounding**: Aggregating merged municipalities can shift vote totals slightly, typically by a handful of votes.
 
 <details>

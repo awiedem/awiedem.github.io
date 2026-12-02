@@ -26,7 +26,7 @@ library(gerda)
 data <- load_gerda_web("federal_cty_harm")
 ```
 
-Current version: **0.8.2**, available on CRAN since 7 November 2026. It exposes 47 datasets, including crosswalks and covariates.
+Current version: **0.8.3**, available on CRAN since 1 December 2026. It exposes 50 datasets, including crosswalks and covariates.
 
 </div>
 <div markdown="1">

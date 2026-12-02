@@ -75,11 +75,19 @@ federal_muni_harm_21:
   rds_mb: 17.2
   updated: 2026-11-04
   xlsx_mb: 44.7
+federal_muni_harm_21_raked:
+  csv_mb: 64.6
+  rds_mb: 17.0
+  updated: 2026-12-01
 federal_muni_harm_25:
   csv_mb: 64.9
   rds_mb: 17.2
   updated: 2026-11-04
   xlsx_mb: 44.5
+federal_muni_harm_25_raked:
+  csv_mb: 64.2
+  rds_mb: 16.9
+  updated: 2026-12-01
 federal_muni_raw:
   csv_mb: 45.5
   rds_mb: 10.4
@@ -90,6 +98,10 @@ federal_muni_unharm:
   rds_mb: 25.2
   updated: 2026-09-28
   xlsx_mb: 60.2
+federal_muni_unharm_raked:
+  csv_mb: 91.6
+  rds_mb: 25.2
+  updated: 2026-12-01
 federal_wkr_2021_on_2025:
   csv_mb: 0.3
   rds_mb: 0.1
@@ -108,13 +120,13 @@ federal_wkr_unharm_long:
 landrat_candidates:
   csv_mb: 1.1
   rds_mb: 0.2
-  updated: 2026-10-27
+  updated: 2026-11-14
   xlsx_mb: 0.7
 landrat_unharm:
   csv_mb: 0.3
   rds_mb: 0.1
-  updated: 2026-10-29
-  xlsx_mb: 0.2
+  updated: 2026-11-14
+  xlsx_mb: 0.3
 ltw_wkr_unharm:
   csv_mb: 7.7
   rds_mb: 1.2
@@ -128,37 +140,37 @@ ltw_wkr_unharm_long:
 mayor_panel:
   csv_mb: 9.6
   rds_mb: 1.5
-  updated: 2026-10-29
-  xlsx_mb: 7.1
+  updated: 2026-11-14
+  xlsx_mb: 7.2
 mayor_panel_annual:
-  csv_mb: 46.2
+  csv_mb: 46.3
   rds_mb: 1.7
-  updated: 2026-10-29
+  updated: 2026-11-14
   xlsx_mb: 27.0
 mayor_panel_annual_harm:
-  csv_mb: 48.4
+  csv_mb: 48.5
   rds_mb: 1.7
-  updated: 2026-10-29
-  xlsx_mb: 27.9
+  updated: 2026-11-14
+  xlsx_mb: 28.0
 mayor_panel_harm:
   csv_mb: 10.0
   rds_mb: 1.5
-  updated: 2026-10-29
+  updated: 2026-11-14
   xlsx_mb: 7.4
 mayoral_candidates:
   csv_mb: 29.6
   rds_mb: 3.7
-  updated: 2026-10-29
+  updated: 2026-11-14
   xlsx_mb: 17.3
 mayoral_harm:
   csv_mb: 10.4
   rds_mb: 1.7
-  updated: 2026-10-29
+  updated: 2026-11-14
   xlsx_mb: 8.0
 mayoral_unharm:
   csv_mb: 9.4
   rds_mb: 1.8
-  updated: 2026-10-29
+  updated: 2026-11-14
   xlsx_mb: 6.3
 municipal_harm:
   csv_mb: 15.9
