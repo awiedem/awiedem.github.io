@@ -84,9 +84,9 @@ If a CSV is saved with a `.txt` extension, rename it to `.csv` or select it thro
 
 <div class="election-section-description" markdown="1">
 
-Bundestag election results at the municipality and county level. Municipality-level data covers **1980&ndash;2025** (unharmonized) and **1990&ndash;2025** (harmonized to 2021 or 2025 boundaries). County-level data covers **1953&ndash;2025** (unharmonized) and **1990&ndash;2025** (harmonized). Includes turnout, valid/invalid votes, and vote shares for all parties; `federal_muni_raw` has party vote counts instead, with joint postal-vote districts as rows of their own. Results at the constituency (Wahlkreis) level are documented under [Constituency Elections](#constituency-elections).
+Bundestag election results at the municipality and county level. Municipality-level data covers **1980&ndash;2025**, unharmonized and harmonized to 2021 or 2025 boundaries; the harmonized files cover West Germany only until 1987. County-level data covers **1953&ndash;2025** (unharmonized) and **1990&ndash;2025** (harmonized). Includes turnout, valid/invalid votes, and vote shares for all parties; `federal_muni_raw` has party vote counts instead, with joint postal-vote districts as rows of their own. First votes per municipality are in separate files, 1980&ndash;2025 without 1987. Results at the constituency (Wahlkreis) level are documented under [Constituency Elections](#constituency-elections).
 
-**Files:** `federal_muni_raw`, `federal_muni_unharm`, `federal_muni_harm_21`, `federal_muni_harm_25`, `federal_cty_unharm`, `federal_cty_harm`
+**Files:** `federal_muni_raw`, `federal_muni_unharm`, `federal_muni_harm_21`, `federal_muni_harm_25`, `federal_muni_unharm_first`, `federal_muni_harm_21_first`, `federal_muni_harm_25_first`, `federal_cty_unharm`, `federal_cty_harm`, and the `_proportional` versions of the municipality files
 
 </div>
 
@@ -94,7 +94,9 @@ Bundestag election results at the municipality and county level. Municipality-le
 
 | Issue | Description |
 |-------|-------------|
-| **Pre-1990 not harmonized** | Municipality-level data exists from 1980, but harmonization only starts at 1990 due to crosswalk limitations. |
+| **Mail-in vote allocation** | Votes from mail-in districts shared by several municipalities go to the members in proportion to their polling-card holders. Since December 2026 the party votes are split by raking: each member's party votes add up to its mail-in votes, and each party's votes add up to the district's. The `_proportional` files keep the earlier rule, under which every member gets the district's party shares. Both versions have the same rows and columns. Files as published before December 2026: tag [`data-2026-12-02`](https://github.com/awiedem/german_election_data/tree/data-2026-12-02). The `federal_muni_*_raked` files are copies of the default files and will be removed in the next release. |
+| **Harmonized 1980s** | Crosswalks start in 1990, so the elections of 1980, 1983 and 1987 use the 1990 crosswalk. Area and population are missing before 1990. |
+| **First votes** | `federal_muni_*_first` have one row per municipality and constituency, with shares of `valid_votes`. There is no first-vote file for 1987. |
 
 </div>
 
@@ -146,7 +148,7 @@ Landtag election results for all 16 states, primarily at municipality level, **1
 
 <div class="election-section-description" markdown="1">
 
-Election results at the constituency (Wahlkreis) level, for both federal and state elections. **Federal:** all 299 Bundestag Wahlkreise, **2002&ndash;2025**, with first and second votes, party vote shares, and the Direktmandat winner in each district. **State:** Landtag Wahlkreise across all 16 states, **1980&ndash;2026** (Saarland from 1980; most states from the 1990s or 2000s), with first and second votes. Both families are published unharmonized, each election on the boundaries in force at the time.
+Election results at the constituency (Wahlkreis) level, for both federal and state elections. **Federal:** all Bundestag Wahlkreise, **1949&ndash;2025** (299 since 2002), with first and second votes, party vote shares, and the Direktmandat winner in each district. **State:** Landtag Wahlkreise across all 16 states, **1980&ndash;2026** (Saarland from 1980; most states from the 1990s or 2000s), with first and second votes. Both families are published unharmonized, each election on the boundaries in force at the time.
 
 **Files:** `federal_wkr_unharm`, `federal_wkr_unharm_long`, `federal_wkr_2021_on_2025`, `wkr_2021_to_2025_crosswalk`, `ltw_wkr_unharm`, `ltw_wkr_unharm_long`
 
@@ -178,7 +180,7 @@ Election results at the constituency (Wahlkreis) level, for both federal and sta
 
 <div class="election-section-description" markdown="1">
 
-Kommunalwahl results at the municipality level, **1969&ndash;2026** (unharmonized) and **1990&ndash;2026** (harmonized; `municipal_harm_25` reaches back to 1969 for Rheinland-Pfalz), covering all 16 states. Includes turnout, party vote shares, and, where available, council **seats** (`seats_*` columns). Municipal elections are not synchronized across Germany&mdash;each state sets its own schedule.
+Kommunalwahl results at the municipality level, **1969&ndash;2026** (unharmonized) and **1990&ndash;2026** (harmonized; `municipal_harm_25` reaches back to 1969 for Rheinland-Pfalz), covering all 16 states. Includes turnout, party vote shares, and, where available, council **seats** (`seats_*` columns and the council size, `seats_total`). Municipal elections are not synchronized across Germany&mdash;each state sets its own schedule.
 
 **Files:** `municipal_unharm`, `municipal_harm`, `municipal_harm_25`
 
@@ -190,7 +192,8 @@ Kommunalwahl results at the municipality level, **1969&ndash;2026** (unharmonize
 |-------|-------------|
 | **Varying reporting standards** | States sometimes lump small local parties or independents into "Other." Disaggregated where possible; flagged otherwise. |
 | **Zero votes vs. no list (`replaced_0_with_na_*`)** | Where a source reports exactly **0** votes for one of the party columns, both the votes and the vote share are recoded 0 &rarr; `NA` and the matching `replaced_0_with_na_<party>` flag is set to 1. A reported 0 almost always means the party **fielded no list** in that municipality rather than that it ran and won no votes; the affected municipalities are overwhelmingly small (median about 1,150 voters, most often Baden-Württemberg), and of the ~105,000 flagged cells only three record a council seat for the flagged party. Leaving the 0 in place would bias averages and time trends downward. So: a **non-`NA` value** means the party ran; **`NA` with flag = 1** means the source reported 0 (in practice: did not stand); **`NA` with flag = 0** means the party is not carried at all in that state-year's source (e.g. AfD before 2013, BSW before 2024). "Party X ran in municipality Y" is therefore simply `!is.na(x)`, and `NA` should **not** be replaced with 0 before averaging. The sources do not themselves separate "ran and received 0 votes" from "did not run", so that distinction cannot be recovered with certainty. |
-| **Council seats (`seats_*`)** | `municipal_unharm` carries the number of council mandates each party won, in thirteen `seats_*` columns, wherever the source reports them (see coverage below). `NA` means no seat source for that state-year, not zero seats. The `seats_*` columns cover only the thirteen major parties, so they **do not sum to council size**: local voter groups (Wählergruppen), joint nominations and independents hold many German local seats and are not yet included, making the row sum a lower bound. Seats are **not harmonized**, because a population-weighted sum of seats across merged municipalities is not a real council: harmonized files fill them only for years they pass through unchanged (2021 in `municipal_harm`, 2025 on in `municipal_harm_25`). Coverage: Baden-Württemberg 1989&ndash;2024, Hessen 1993&ndash;2021, Thüringen 1994&ndash;2024, NRW 1994&ndash;2025, Brandenburg 2003&ndash;2024, Rheinland-Pfalz 1984&ndash;2019, Sachsen-Anhalt 1994&ndash;2024, Mecklenburg-Vorpommern 2014 (26 Gemeinden), 2019, 2024, Saarland 2019, Niedersachsen 2011/2016/2021, Schleswig-Holstein 2018, Bayern 2026, and Bremen/Hamburg (Bürgerschaft). No seat data for Berlin or Sachsen. |
+| **Council seats (`seats_*`)** | `municipal_unharm` carries the number of council mandates each party won, in thirteen `seats_*` columns, wherever the source reports them (see coverage below). `NA` means no seat source for that state-year, not zero seats. The `seats_*` columns cover only the thirteen major parties, so they **do not sum to council size**: local voter groups (Wählergruppen), joint nominations and independents hold many German local seats. The row sum is therefore a lower bound; `seats_total` gives the council size. Seats are **not harmonized**, because a population-weighted sum of seats across merged municipalities is not a real council: harmonized files fill them only for years they pass through unchanged (2021 in `municipal_harm`, 2025 on in `municipal_harm_25`). Coverage: Baden-Württemberg 1989&ndash;2024, Hessen 1993&ndash;2021, Thüringen 1994&ndash;2024, NRW 1994&ndash;2025, Brandenburg 2003&ndash;2024, Rheinland-Pfalz 1984&ndash;2019, Sachsen-Anhalt 1994&ndash;2024, Mecklenburg-Vorpommern 2014 (26 Gemeinden), 2019, 2024, Saarland 2019, Niedersachsen 2011/2016/2021, Schleswig-Holstein 2018, Bayern 2026, and Bremen/Hamburg (Bürgerschaft). No party seats for Berlin or Sachsen. |
+| **Council size (`seats_total`)** | The seats of the council elected at that election, excluding the mayor, as the statistical office reports them (`seats_total_source` names the source). Sachsen 2004&ndash;2014 and Saarland 2014 are preliminary results. Not harmonized, like the party seats. |
 
 </div>
 
@@ -228,7 +231,7 @@ Kommunalwahl results at the municipality level, **1969&ndash;2026** (unharmonize
 
 European Parliament election results at the municipality level for **4 elections: 2009, 2014, 2019, 2024**. Harmonized to 2021 boundaries.
 
-**Files:** `european_muni_unharm`, `european_muni_harm`
+**Files:** `european_muni_unharm`, `european_muni_harm`, and their `_proportional` versions
 
 </div>
 
@@ -237,7 +240,7 @@ European Parliament election results at the municipality level for **4 elections
 | Issue | Description |
 |-------|-------------|
 | **Vote shares use valid votes** | Party shares are shares of `valid_votes`. Releases before 27 September 2026 used `number_voters`; multiply such an older share by `number_voters / valid_votes` to convert it. |
-| **Mail-in vote allocation** | Votes from shared Briefwahl districts distributed proportionally to municipalities. Each party's allocated votes are rounded separately, so shares in those municipalities can sum to slightly more or less than 1. The `_raked` files use a different split (see below). |
+| **Mail-in vote allocation** | Votes from shared Briefwahl districts go to the member municipalities. Since December 2026 the party votes are split by raking, as in the federal files; the `_proportional` files keep the earlier rule. Allocated party votes are not rounded, so `share * valid_votes` need not be a whole number. |
 
 </div>
 
@@ -347,7 +350,7 @@ Kreistag (county council) election results, **1948&ndash;2026**, at both municip
 Harmonized files map every election onto fixed municipal and county boundaries, using official crosswalks to track mergers, splits, and boundary shifts.
 
 - **Population-weighted aggregation**: Where multiple municipalities merged, votes are aggregated to the new municipality's boundaries using population-based weighting.
-- **Mail-in vote allocation**: For mail-in voting districts shared by multiple municipalities, mail-in votes are allocated proportionally based on the number of polling-card voters in each municipality. This is an approximation. Under this rule every member municipality receives the district's mail-in party shares, which pulls its results toward the district average. The `_raked` versions of the three federal municipality files (`federal_muni_unharm_raked`, `federal_muni_harm_21_raked`, `federal_muni_harm_25_raked`) keep each municipality's number of mail-in votes but split them across parties in proportion to its own in-person result (shrunk toward the district's for small municipalities), while still matching the district's mail-in totals per party. In these files, party votes add up to valid votes in all but a few rows. Turnout and all other columns are identical to the default files; only party shares in municipalities that share a mail-in district differ, by 0.2–0.4 percentage points on average.
+- **Mail-in vote allocation**: For mail-in voting districts shared by multiple municipalities, mail-in votes are allocated by the number of polling-card holders in each municipality. In the federal and European files the party votes are then split by raking: each municipality keeps its number of mail-in votes, but they are split across parties in proportion to its own in-person result (shrunk toward the district's for small municipalities), while the district's mail-in totals per party are kept. The `_proportional` files keep the earlier rule, under which every member municipality receives the district's mail-in party shares, which pulls its results toward the district average. This is an approximation.
 - **Rounding**: Aggregating merged municipalities can shift vote totals slightly, typically by a handful of votes.
 
 <details>
@@ -379,7 +382,7 @@ The code that generates the datasets is in the `code` folder of our [GitHub repo
 
 ## Acknowledgements
 
-We thank Cornelius Erfort, Sascha Riaz and Moritz Marbach for helpful comments. We also thank the anonymous reviewers at *Scientific Data* for their constructive feedback. Thanks to Daniela Gaus, Maurice Baudet von Gersdorff, and Luca Schenk for excellent research assistance and Victor Kreitman for providing code and data on election dates.
+We thank Cornelius Erfort, Sascha Riaz and Moritz Marbach for helpful comments. We also thank the anonymous reviewers at *Scientific Data* for their constructive feedback. Thanks to Daniela Gaus, Maurice Baudet von Gersdorff, and Luca Schenk for excellent research assistance and Victor Kreitman for providing code and data on election dates. We thank Marlon Boehmer for contributing council sizes collected from the statistical offices.
 
 <h2 id="citation">Citation</h2>
 

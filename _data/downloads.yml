@@ -51,72 +51,110 @@ cty_crosswalks:
   updated: 2024-10-01
   xlsx_mb: 0.7
 european_muni_harm:
-  csv_mb: 31.2
+  csv_mb: 31.3
   rds_mb: 9.6
-  updated: 2026-09-28
-  xlsx_mb: 23.6
+  updated: 2026-12-05
+  xlsx_mb: 24.8
+european_muni_harm_proportional:
+  csv_mb: 31.3
+  rds_mb: 9.6
+  updated: 2026-12-05
 european_muni_unharm:
-  csv_mb: 32.0
+  csv_mb: 32.1
+  rds_mb: 10.0
+  updated: 2026-12-05
+  xlsx_mb: 25.5
+european_muni_unharm_proportional:
+  csv_mb: 32.1
   rds_mb: 9.9
-  updated: 2026-09-28
-  xlsx_mb: 24.2
+  updated: 2026-12-05
 federal_cty_harm:
   csv_mb: 2.6
   rds_mb: 0.8
-  updated: 2026-11-04
+  updated: 2026-12-04
   xlsx_mb: 2.3
 federal_cty_unharm:
   csv_mb: 4.0
   rds_mb: 1.1
-  updated: 2026-03-27
+  updated: 2026-12-04
   xlsx_mb: 2.3
 federal_muni_harm_21:
-  csv_mb: 65.3
-  rds_mb: 17.2
-  updated: 2026-11-04
-  xlsx_mb: 44.7
-federal_muni_harm_21_raked:
-  csv_mb: 64.6
-  rds_mb: 17.0
-  updated: 2026-12-01
+  csv_mb: 76.8
+  rds_mb: 19.8
+  updated: 2026-12-05
+  xlsx_mb: 52.4
+federal_muni_harm_21_first:
+  csv_mb: 51.1
+  rds_mb: 11.6
+  updated: 2026-12-05
+  xlsx_mb: 25.9
+federal_muni_harm_21_first_proportional:
+  csv_mb: 51.2
+  rds_mb: 11.6
+  updated: 2026-12-05
+  xlsx_mb: 25.9
+federal_muni_harm_21_proportional:
+  csv_mb: 77.1
+  rds_mb: 19.9
+  updated: 2026-12-05
 federal_muni_harm_25:
-  csv_mb: 64.9
-  rds_mb: 17.2
-  updated: 2026-11-04
-  xlsx_mb: 44.5
-federal_muni_harm_25_raked:
-  csv_mb: 64.2
-  rds_mb: 16.9
-  updated: 2026-12-01
+  csv_mb: 76.3
+  rds_mb: 19.8
+  updated: 2026-12-05
+  xlsx_mb: 52.3
+federal_muni_harm_25_first:
+  csv_mb: 51.0
+  rds_mb: 11.6
+  updated: 2026-12-05
+  xlsx_mb: 25.9
+federal_muni_harm_25_first_proportional:
+  csv_mb: 51.1
+  rds_mb: 11.6
+  updated: 2026-12-05
+  xlsx_mb: 25.9
+federal_muni_harm_25_proportional:
+  csv_mb: 76.6
+  rds_mb: 19.8
+  updated: 2026-12-05
 federal_muni_raw:
   csv_mb: 45.5
   rds_mb: 10.4
   updated: 2025-05-07
   xlsx_mb: 37.5
 federal_muni_unharm:
-  csv_mb: 91.6
+  csv_mb: 92.0
   rds_mb: 25.2
-  updated: 2026-09-28
-  xlsx_mb: 60.2
-federal_muni_unharm_raked:
-  csv_mb: 91.6
-  rds_mb: 25.2
-  updated: 2026-12-01
+  updated: 2026-12-05
+  xlsx_mb: 60.7
+federal_muni_unharm_first:
+  csv_mb: 57.5
+  rds_mb: 12.6
+  updated: 2026-12-05
+  xlsx_mb: 28.5
+federal_muni_unharm_first_proportional:
+  csv_mb: 57.6
+  rds_mb: 12.6
+  updated: 2026-12-05
+  xlsx_mb: 28.5
+federal_muni_unharm_proportional:
+  csv_mb: 92.3
+  rds_mb: 25.3
+  updated: 2026-12-05
 federal_wkr_2021_on_2025:
   csv_mb: 0.3
   rds_mb: 0.1
   updated: 2026-07-14
   xlsx_mb: 0.2
 federal_wkr_unharm:
-  csv_mb: 2.0
-  rds_mb: 0.5
-  updated: 2026-07-14
-  xlsx_mb: 1.4
+  csv_mb: 5.6
+  rds_mb: 1.2
+  updated: 2026-12-04
+  xlsx_mb: 3.2
 federal_wkr_unharm_long:
-  csv_mb: 14.9
-  rds_mb: 0.8
-  updated: 2026-07-14
-  xlsx_mb: 7.5
+  csv_mb: 31.5
+  rds_mb: 1.7
+  updated: 2026-12-04
+  xlsx_mb: 16.1
 landrat_candidates:
   csv_mb: 1.1
   rds_mb: 0.2
@@ -173,20 +211,20 @@ mayoral_unharm:
   updated: 2026-11-14
   xlsx_mb: 6.3
 municipal_harm:
-  csv_mb: 15.9
+  csv_mb: 16.1
   rds_mb: 2.7
-  updated: 2026-11-04
+  updated: 2026-12-02
   xlsx_mb: 11.3
 municipal_harm_25:
-  csv_mb: 18.3
+  csv_mb: 18.5
   rds_mb: 3.0
-  updated: 2026-11-04
-  xlsx_mb: 12.9
+  updated: 2026-12-02
+  xlsx_mb: 13.0
 municipal_unharm:
-  csv_mb: 19.4
-  rds_mb: 3.8
-  updated: 2026-10-13
-  xlsx_mb: 13.7
+  csv_mb: 21.6
+  rds_mb: 3.9
+  updated: 2026-12-02
+  xlsx_mb: 14.6
 state_harm_21:
   csv_mb: 62.9
   rds_mb: 11.0

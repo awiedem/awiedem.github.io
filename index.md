@@ -78,7 +78,7 @@ image: /assets/images/map_elec_fed_combined.jpg
       <tr>
         <td><span class="series-name">Federal elections</span><span class="series-de">Bundestagswahlen</span></td>
         <td>Municipalities, counties, constituencies</td>
-        <td>1953&ndash;2025</td>
+        <td>1949&ndash;2025</td>
         <td><div class="file-links"><a href="/election-data/#federal-elections" aria-label="Download federal elections">Download</a><a href="/usage-notes/#federal-elections" aria-label="Documentation for federal elections">Documentation</a></div></td>
       </tr>
       <tr>
