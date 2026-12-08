@@ -28,6 +28,8 @@ data <- load_gerda_web("federal_cty_harm")
 
 Current version: **0.8.3**, available on CRAN since 1 December 2026. It exposes 50 datasets, including crosswalks and covariates.
 
+The CRAN version loads the default federal files, which now use the raked mail-in allocation. The files added in the December 2026 release (`_first`, `_proportional`) and the PolPaL IDs in `party_crosswalk()` need the GitHub development version until the next CRAN release.
+
 </div>
 <div markdown="1">
 
@@ -41,6 +43,8 @@ pip install gerda
 import gerda
 data = gerda.load("federal_cty_harm")
 ```
+
+Current version: **0.2.3** on PyPI, with all 58 datasets of the December 2026 release.
 
 A lightweight loader that returns pandas DataFrames, or polars optionally.
 
