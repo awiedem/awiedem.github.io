@@ -113,7 +113,7 @@ Bundestag election results at the municipality and county level. Municipality-le
 
 <div class="election-section-description" markdown="1">
 
-Landtag election results for all 16 states, primarily at municipality level, **1946&ndash;2026**. Harmonized versions cover **1990&ndash;2026** with three boundary targets (2021, 2023, 2025). The unharmonized file preserves all individual party columns. Results at the constituency (Wahlkreis) level are documented under [Constituency Elections](#constituency-elections).
+Landtag election results for all 16 states, primarily at municipality level, **1946&ndash;2026**. Harmonized versions cover **1946&ndash;2026** with three boundary targets (2021, 2023, 2025); before 1990 they go through the 1990 crosswalk, have no area or population, and leave out Nordrhein-Westfalen before 1975, Saarland 1970 and 1975 and Hamburg's June 1982 election. The unharmonized file preserves all individual party columns. Results at the constituency (Wahlkreis) level are documented under [Constituency Elections](#constituency-elections).
 
 **Files:** `state_unharm`, `state_harm_21`, `state_harm_23`, `state_harm_25`
 
