@@ -228,22 +228,22 @@ municipal_unharm:
 state_harm_21:
   csv_mb: 98.4
   rds_mb: 15.9
-  updated: 2026-12-08
+  updated: 2026-12-09
   xlsx_mb: 35.3
 state_harm_23:
   csv_mb: 98.3
   rds_mb: 16.0
-  updated: 2026-12-08
+  updated: 2026-12-09
   xlsx_mb: 35.2
 state_harm_25:
   csv_mb: 98.2
   rds_mb: 15.9
-  updated: 2026-12-08
+  updated: 2026-12-09
   xlsx_mb: 35.2
 state_unharm:
   csv_mb: 96.5
   rds_mb: 13.6
-  updated: 2026-12-08
+  updated: 2026-12-09
   xlsx_mb: 30.9
 wkr_2021_to_2025_crosswalk:
   csv_mb: 0.0
