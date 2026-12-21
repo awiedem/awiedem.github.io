@@ -158,93 +158,98 @@ federal_wkr_unharm_long:
 landrat_candidates:
   csv_mb: 1.1
   rds_mb: 0.2
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 0.7
 landrat_unharm:
   csv_mb: 0.3
   rds_mb: 0.1
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 0.3
 ltw_wkr_unharm:
-  csv_mb: 7.7
+  csv_mb: 7.0
   rds_mb: 1.2
-  updated: 2026-09-27
-  xlsx_mb: 2.5
+  updated: 2026-12-21
+  xlsx_mb: 2.6
 ltw_wkr_unharm_long:
-  csv_mb: 20.3
+  csv_mb: 20.5
   rds_mb: 1.6
-  updated: 2026-09-27
-  xlsx_mb: 12.0
+  updated: 2026-12-21
+  xlsx_mb: 12.2
 mayor_panel:
   csv_mb: 9.6
   rds_mb: 1.5
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 7.2
 mayor_panel_annual:
   csv_mb: 46.3
   rds_mb: 1.7
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 27.0
 mayor_panel_annual_harm:
   csv_mb: 48.5
   rds_mb: 1.7
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 28.0
 mayor_panel_harm:
   csv_mb: 10.0
   rds_mb: 1.5
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 7.4
 mayoral_candidates:
-  csv_mb: 29.6
+  csv_mb: 29.7
   rds_mb: 3.7
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 17.3
 mayoral_harm:
   csv_mb: 10.4
   rds_mb: 1.7
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 8.0
 mayoral_unharm:
   csv_mb: 9.4
   rds_mb: 1.8
-  updated: 2026-11-14
+  updated: 2026-12-21
   xlsx_mb: 6.3
 municipal_harm:
   csv_mb: 16.1
   rds_mb: 2.7
-  updated: 2026-12-02
+  updated: 2026-12-21
   xlsx_mb: 11.3
 municipal_harm_25:
   csv_mb: 18.5
   rds_mb: 3.0
-  updated: 2026-12-02
+  updated: 2026-12-21
   xlsx_mb: 13.0
+municipal_lists_unharm:
+  csv_mb: 0.9
+  rds_mb: 0.2
+  updated: 2026-12-21
+  xlsx_mb: 0.6
 municipal_unharm:
   csv_mb: 21.6
   rds_mb: 3.9
-  updated: 2026-12-02
+  updated: 2026-12-21
   xlsx_mb: 14.6
 state_harm_21:
-  csv_mb: 98.4
-  rds_mb: 15.9
-  updated: 2026-12-09
-  xlsx_mb: 35.3
+  csv_mb: 99.4
+  rds_mb: 16.1
+  updated: 2026-12-21
+  xlsx_mb: 35.5
 state_harm_23:
-  csv_mb: 98.3
-  rds_mb: 16.0
-  updated: 2026-12-09
-  xlsx_mb: 35.2
+  csv_mb: 99.3
+  rds_mb: 16.1
+  updated: 2026-12-21
+  xlsx_mb: 35.4
 state_harm_25:
-  csv_mb: 98.2
-  rds_mb: 15.9
-  updated: 2026-12-09
-  xlsx_mb: 35.2
+  csv_mb: 99.2
+  rds_mb: 16.1
+  updated: 2026-12-21
+  xlsx_mb: 35.3
 state_unharm:
-  csv_mb: 96.5
-  rds_mb: 13.6
-  updated: 2026-12-09
-  xlsx_mb: 30.9
+  csv_mb: 97.5
+  rds_mb: 13.7
+  updated: 2026-12-21
+  xlsx_mb: 31.1
 wkr_2021_to_2025_crosswalk:
   csv_mb: 0.0
   rds_mb: 0.0
