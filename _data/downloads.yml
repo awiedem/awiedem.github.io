@@ -26,20 +26,20 @@ county_council_seats:
   updated: 2026-07-22
   xlsx_mb: 0.6
 county_elec_harm_21_cty:
-  csv_mb: 2.1
+  csv_mb: 2.2
   rds_mb: 0.3
-  updated: 2026-11-04
+  updated: 2026-12-23
   xlsx_mb: 0.6
 county_elec_harm_21_muni:
-  csv_mb: 41.6
-  rds_mb: 4.7
-  updated: 2026-11-04
-  xlsx_mb: 11.3
+  csv_mb: 44.6
+  rds_mb: 5.0
+  updated: 2026-12-23
+  xlsx_mb: 11.9
 county_elec_unharm:
-  csv_mb: 59.5
-  rds_mb: 5.4
-  updated: 2026-09-28
-  xlsx_mb: 11.7
+  csv_mb: 66.1
+  rds_mb: 5.8
+  updated: 2026-12-23
+  xlsx_mb: 12.7
 cty_area_pop_emp:
   csv_mb: 0.8
   rds_mb: 0.2
@@ -156,14 +156,14 @@ federal_wkr_unharm_long:
   updated: 2026-12-04
   xlsx_mb: 16.1
 landrat_candidates:
-  csv_mb: 1.1
+  csv_mb: 1.2
   rds_mb: 0.2
-  updated: 2026-12-21
+  updated: 2026-12-23
   xlsx_mb: 0.7
 landrat_unharm:
-  csv_mb: 0.3
+  csv_mb: 0.4
   rds_mb: 0.1
-  updated: 2026-12-21
+  updated: 2026-12-23
   xlsx_mb: 0.3
 ltw_wkr_unharm:
   csv_mb: 7.0
@@ -178,58 +178,58 @@ ltw_wkr_unharm_long:
 mayor_panel:
   csv_mb: 9.6
   rds_mb: 1.5
-  updated: 2026-12-21
+  updated: 2026-12-23
   xlsx_mb: 7.2
 mayor_panel_annual:
   csv_mb: 46.3
   rds_mb: 1.7
-  updated: 2026-12-21
+  updated: 2026-12-23
   xlsx_mb: 27.0
 mayor_panel_annual_harm:
   csv_mb: 48.5
-  rds_mb: 1.7
-  updated: 2026-12-21
+  rds_mb: 1.8
+  updated: 2026-12-23
   xlsx_mb: 28.0
 mayor_panel_harm:
-  csv_mb: 10.0
+  csv_mb: 10.1
   rds_mb: 1.5
-  updated: 2026-12-21
+  updated: 2026-12-23
   xlsx_mb: 7.4
 mayoral_candidates:
-  csv_mb: 29.7
-  rds_mb: 3.7
-  updated: 2026-12-21
-  xlsx_mb: 17.3
+  csv_mb: 30.5
+  rds_mb: 3.8
+  updated: 2026-12-23
+  xlsx_mb: 17.8
 mayoral_harm:
-  csv_mb: 10.4
-  rds_mb: 1.7
-  updated: 2026-12-21
-  xlsx_mb: 8.0
-mayoral_unharm:
-  csv_mb: 9.4
+  csv_mb: 10.9
   rds_mb: 1.8
-  updated: 2026-12-21
-  xlsx_mb: 6.3
+  updated: 2026-12-23
+  xlsx_mb: 8.4
+mayoral_unharm:
+  csv_mb: 9.9
+  rds_mb: 1.9
+  updated: 2026-12-23
+  xlsx_mb: 6.6
 municipal_harm:
-  csv_mb: 16.1
-  rds_mb: 2.7
-  updated: 2026-12-21
-  xlsx_mb: 11.3
+  csv_mb: 16.5
+  rds_mb: 2.8
+  updated: 2026-12-23
+  xlsx_mb: 11.6
 municipal_harm_25:
-  csv_mb: 18.5
-  rds_mb: 3.0
-  updated: 2026-12-21
-  xlsx_mb: 13.0
+  csv_mb: 19.0
+  rds_mb: 3.1
+  updated: 2026-12-23
+  xlsx_mb: 13.3
 municipal_lists_unharm:
   csv_mb: 0.9
   rds_mb: 0.2
   updated: 2026-12-21
   xlsx_mb: 0.6
 municipal_unharm:
-  csv_mb: 21.6
-  rds_mb: 3.9
-  updated: 2026-12-21
-  xlsx_mb: 14.6
+  csv_mb: 23.6
+  rds_mb: 4.2
+  updated: 2026-12-23
+  xlsx_mb: 16.0
 state_harm_21:
   csv_mb: 99.4
   rds_mb: 16.1
